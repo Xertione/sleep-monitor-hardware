@@ -1,0 +1,6 @@
+# 敏感配置（每人独立配置，需从 config.example.h 拷贝并填入实际值）
+Src/mixly/config.h
+
+# 系统文件
+.DS_Store
+Thumbs.db
